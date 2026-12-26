@@ -1,0 +1,7 @@
+# Godot cache and local export outputs (not part of the source)
+.godot/
+build/
+*.pck
+*.exe
+*.log
+
